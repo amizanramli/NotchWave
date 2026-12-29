@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleDevelopmentRegion</key>
+    <string>en</string>
+    <key>CFBundleExecutable</key>
+    <string>NotchWave</string>
+    <key>CFBundleIdentifier</key>
+    <string>com.local.notchwave</string>
+    <key>CFBundleInfoDictionaryVersion</key>
+    <string>6.0</string>
+    <key>CFBundleName</key>
+    <string>NotchWave</string>
+    <key>CFBundleDisplayName</key>
+    <string>NotchWave</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleShortVersionString</key>
+    <string>1.0.0</string>
+    <key>CFBundleVersion</key>
+    <string>1</string>
+    <key>LSMinimumSystemVersion</key>
+    <string>15.0</string>
+    <key>LSUIElement</key>
+    <true/>
+    <key>NSHighResolutionCapable</key>
+    <true/>
+    <key>NSAudioCaptureUsageDescription</key>
+    <string>NotchWave captures system audio locally in memory to drive the live notch music visualizer. No audio is recorded or sent anywhere.</string>
+    <key>NSAppleEventsUsageDescription</key>
+    <string>NotchWave sends playback commands to Apple Music and Spotify when you use the mini player controls.</string>
+</dict>
+</plist>
