@@ -17,6 +17,10 @@
 
 </div>
 
+<p align="center">
+  <img src="docs/assets/01-hero-social-preview.png" alt="NotchWave — Native macOS Dynamic Island with live audio visualization and CRT oscilloscope" width="100%" />
+</p>
+
 ---
 
 ## Why NotchWave?
@@ -27,6 +31,10 @@ Most Dynamic Island apps for macOS run heavy web views or background polling loo
 - **0.0% idle CPU** — the `CADisplayLink` sleeps automatically when audio goes silent
 - **~296 KB app bundle** — lightweight, instant launch, no Dock icon (`LSUIElement`)
 - **No Screen Recording permission or virtual audio driver required** — uses the native macOS 15 `CATapDescription` global audio tap
+
+<p align="center">
+  <img src="docs/assets/03-performance-settings.png" alt="NotchWave Settings UI and performance metrics: 15 MB RAM, 0.0% idle CPU, 296 KB bundle, 0 dependencies" width="100%" />
+</p>
 
 ---
 
@@ -45,6 +53,10 @@ Powered by a real-time 512-point Hann-windowed `vDSP_fft_zrip` spectrum analyzer
    - **Phosphor persistence** trail & soft-clip limiting
    - Adjustable **timebase zoom** (`0.5× – 3.0×`)
    - 4 color presets: *Phosphor Green*, *Album Art Accent*, *Cyan CRT*, *Amber Scope*
+
+<p align="center">
+  <img src="docs/assets/02-visualizers-showcase.png" alt="NotchWave 5 real-time visualizer modes: CRT Oscilloscope, Multicolor Ribbons, Album-Tinted Ribbons, Equalizer Bars, Minimal Mono Wave" width="100%" />
+</p>
 
 ### Seamless Hover Mini Player
 - Anchors flush to your MacBook's physical notch (with a slim floating pill fallback on notchless external displays)
